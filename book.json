@@ -1,0 +1,19 @@
+{
+  "title": "ISTQB Foundation Level - Tiếng Việt",
+  "description": "Giáo trình ISTQB Foundation Level đầy đủ bằng tiếng Việt với ví dụ thực tế từ các công ty Việt Nam",
+  "author": "ISTQB Foundation Vietnamese Team",
+  "language": "vi",
+  "direction": "ltr",
+  "gitbook": ">=3.0.0",
+  "root": ".",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "links": {
+    "sidebar": {
+      "ISTQB Official": "https://www.istqb.org",
+      "GitHub Repository": "https://github.com/hongbietcode/istqb-foudation"
+    }
+  }
+}
